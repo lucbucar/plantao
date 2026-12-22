@@ -1,7 +1,7 @@
 {
- "name": "Plantão de bolso",
- "short_name": "Plantão",
- "description": "Guia de bolso para plantão em pronto-socorro.",
+ "name": "OPS de bolso",
+ "short_name": "OPS",
+ "description": "Resumo médico de bolso: pronto-socorro e postinho.",
  "lang": "pt-BR",
  "id": "./",
  "start_url": "./",
