@@ -1,5 +1,5 @@
 /* A versão muda sozinha a cada montagem. O que fica no localStorage não é tocado aqui. */
-const VERSAO='f718f5523336',FOTOS='plantao-fotos-1',PRE='plantao-bolso-',CACHE=PRE+VERSAO;
+const VERSAO='3b8c97e4fd04',FOTOS='plantao-fotos-1',PRE='plantao-bolso-',CACHE=PRE+VERSAO;
 const ARQ=['./',...["index.html", "manifest.webmanifest", "apple-touch-icon.png", "icone-192.png", "icone-512.png", "icone-maskable-512.png"]];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ARQ.map(u=>new Request(u,{cache:'reload'}))))));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith(PRE)&&k!==CACHE)await caches.delete(k);await self.clients.claim()})()));
